@@ -1,4 +1,4 @@
-import nupippomob from '../assets/nupippomob.webp'
+import nupippomob from '../assets/nupippo-playstore.jpeg'
 
 // A phone-shaped frame. Pass src for a real screenshot, otherwise the default mobile image is shown.
 export default function PhoneFrame({ src = nupippomob, alt = 'NuPippo app screenshot', className = '' }) {

@@ -51,7 +51,7 @@ p { margin: 0; }
   text-decoration: none; cursor: pointer;
   transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
 }
-.btn:hover { transform: translateY(-3px) rotate(-1deg); }
+.btn:hover { transform: translateY(-3px); }
 .btn:active { transform: translateY(0); }
 .btn-primary { background: var(--blue-deep); color: #fff; box-shadow: 0 10px 0 -4px #0f4aa6, var(--shadow); }
 .btn-primary:hover { background: #1c74ee; }
@@ -59,6 +59,7 @@ p { margin: 0; }
 .btn-sun { background: var(--sun); color: var(--navy); box-shadow: 0 6px 0 -2px #e0a800; }
 .btn-small { padding: 8px 22px; font-size: 1.02rem; }
 .btn-full { width: 100%; }
+.btn-full:hover { transform: translateY(-2px); }
 .btn[disabled] { opacity: 0.7; cursor: wait; }
 
 /* ───────── Logo + Navbar ───────── */
@@ -301,17 +302,38 @@ p { margin: 0; }
 .shot p { margin-top: 14px; font-weight: 800; color: var(--navy); }
 
 /* ───────── Footer ───────── */
-.footer { background: var(--navy); color: #d9e6fa; padding: 48px 0 40px; }
-.footer-inner { display: grid; grid-template-columns: 1.2fr 1fr 1.2fr; gap: 28px; align-items: center; }
+.footer { background: var(--navy); color: #d9e6fa; padding: 52px 0 42px; border-top: 4px solid rgba(255, 255, 255, 0.08); }
+.footer-inner { display: grid; grid-template-columns: 1fr auto auto; gap: 32px; align-items: center; }
 .footer-brand { display: flex; align-items: center; gap: 14px; }
 .footer-brand .brand-name { color: #fff; display: block; font-size: 1.5rem; }
-.footer-links { display: flex; flex-wrap: wrap; gap: 8px 22px; justify-content: center; font-weight: 700; }
-.footer-links a, .footer-copy a { text-decoration: none; }
+.footer-links { display: flex; flex-wrap: wrap; gap: 10px 24px; justify-content: center; font-weight: 700; }
+.footer-links a, .footer-copy a { text-decoration: none; transition: color 0.2s ease; }
 .footer-links a:hover, .footer-copy a:hover { color: var(--sun); }
-.footer-copy { text-align: right; font-size: 0.95rem; }
-@media (max-width: 860px) {
-  .footer-inner { grid-template-columns: 1fr; text-align: center; justify-items: center; }
-  .footer-copy { text-align: center; }
+.footer-copy { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; text-align: right; font-size: 0.95rem; }
+.footer-copy-line { white-space: nowrap; margin: 0; }
+.footer-privacy-link { color: var(--sun); font-weight: 700; }
+.footer-privacy-link:hover { text-decoration: underline; }
+.footer-email-link { opacity: 0.9; }
+@media (max-width: 960px) {
+  .footer-inner { grid-template-columns: 1fr; text-align: center; justify-items: center; gap: 22px; }
+  .footer-copy { align-items: center; text-align: center; }
+}
+@media (max-width: 480px) {
+  .footer-copy-line { white-space: normal; }
+}
+
+/* ───────── Privacy Policy ───────── */
+.privacy-page { padding: 64px 0 84px; background: var(--sky); }
+.privacy-card { max-width: 860px; margin: 0 auto; background: #fff; border-radius: 28px; padding: 40px 44px; box-shadow: var(--shadow); }
+.privacy-card h1 { font-size: clamp(2rem, 4vw, 2.6rem); color: var(--navy); margin-bottom: 6px; }
+.privacy-updated { color: var(--muted, #5c6f8a); font-weight: 700; margin-bottom: 22px; }
+.privacy-card h2 { font-size: 1.35rem; color: var(--navy); margin: 26px 0 10px; }
+.privacy-card h3 { font-size: 1.05rem; color: var(--navy); margin: 14px 0 6px; }
+.privacy-card p { line-height: 1.7; margin-bottom: 12px; color: var(--ink, #1e2a3a); }
+.privacy-card ul { margin: 8px 0 14px 22px; display: grid; gap: 6px; line-height: 1.6; }
+@media (max-width: 640px) {
+  .privacy-page { padding: 40px 0 60px; }
+  .privacy-card { padding: 28px 22px; border-radius: 22px; }
 }
 
 /* ───────── Back to top ───────── */

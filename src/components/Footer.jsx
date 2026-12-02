@@ -14,18 +14,24 @@ export default function Footer() {
           </div>
         </div>
 
-        <ul className="footer-links">
+        {/* <ul className="footer-links">
           <li><Link to="/#home">Home</Link></li>
           <li><Link to="/#about">About Us</Link></li>
           <li><Link to="/#feedback">Feedback</Link></li>
           <li><Link to="/get-app">Get App</Link></li>
-        </ul>
+        </ul> */}
 
-        <p className="footer-copy">
-          © {new Date().getFullYear()} {SITE.company} All rights reserved.
-          <br />
-          <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
-        </p>
+        <div className="footer-copy">
+          <p className="footer-copy-line">
+            © {new Date().getFullYear()} {SITE.company} 
+          </p>
+          <Link to="/privacy-policy" className="footer-privacy-link">
+            Privacy Policy
+          </Link>
+          <a href={`mailto:${SITE.email}`} className="footer-email-link">
+            {SITE.email}
+          </a>
+        </div>
       </div>
     </footer>
   )

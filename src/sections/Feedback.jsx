@@ -63,7 +63,7 @@ export default function Feedback() {
               <div className="field-row">
                 <label className="field">
                   <span>Your name</span>
-                  <input type="text" value={form.name} onChange={update('name')} placeholder="e.g. Ayesha" autoComplete="name" />
+                  <input type="text" value={form.name} onChange={update('name')} placeholder="Enter your name" autoComplete="name" />
                 </label>
                 <label className="field">
                   <span>Email</span>
@@ -80,7 +80,7 @@ export default function Feedback() {
                 </select>
               </label>
 
-              <div className="field">
+              {/* <div className="field">
                 <span>How do you like NuPippo?</span>
                 <div className="faces" role="radiogroup" aria-label="Rating">
                   {FACES.map((f) => (
@@ -98,7 +98,7 @@ export default function Feedback() {
                     </button>
                   ))}
                 </div>
-              </div>
+              </div> */}
 
               <label className="field">
                 <span>Your message</span>
